@@ -1,0 +1,5 @@
+# Auth OS boot properties
+on early-init
+    setprop ro.authos.boot_stage early
+on boot
+    setprop ro.authos.boot_stage complete
